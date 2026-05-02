@@ -1,0 +1,2 @@
+anthropic>=0.40.0   # for Claude (Anthropic API)
+openai>=1.0.0       # for GPT (OpenAI API)
